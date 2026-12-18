@@ -7,6 +7,11 @@
 Built and tested on **Lenovo LOQ 15IAX9** (`i5-12450HX` + **RTX 3050 6GB Laptop 95W** + `24GB DDR5` + `NVMe SSD`) by **[Nocture PC (@locdeptrai1505)](https://www.youtube.com/@locdeptrai1505)**.
 
 > **Disclaimer:** This repository contains **only** open-source VODKA patches, build scripts, and configuration files under GNU GPL v3. **No copyrighted game files are included or shared.**
+> 
+
+
+> **Support:** 100% free & open-source. If this saved your 6GB laptop, you can [buy me a coffee on Ko-fi](https://ko-fi.com/lochuu)!
+
 
 ---
 
