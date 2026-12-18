@@ -1,4 +1,6 @@
-# VODKA 6GB VRAM x AMER v5.2.8.1 Optimization Packs
+
+
+> **Support:** 100% free & open-source. If this saved your 6GB laptop, you can [buy me a coffee on Ko-fi](https://ko-fi.com/lochuu)!# VODKA 6GB VRAM x AMER v5.2.8.1 Optimization Packs
 
 6GB VRAM optimization patches, pre-compiled drop-in packs, portable launcher scripts, and validated `settings.ini` presets for open-source **[skuza-oss/vodka](https://github.com/skuza-oss/vodka)** (`v0.7.6` & `v0.7.7`), incorporating runtime memory optimizations reverse-ported from **[MorizBrasco/amer](https://github.com/MorizBrasco/amer)** (`v5.2.8.1`).
 
